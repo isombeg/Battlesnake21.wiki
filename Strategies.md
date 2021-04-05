@@ -1,2 +1,1 @@
-# Aleksiy’s Snake 
-BFS was used to find the nearest food. In the early game, it would eat the closest food until reaching a size of 10. Then, a secondary strategy would kick in. If it was far away from food, it would BFS to the nearest food. Once close, it would A* back to two spaces from its tail, delaying until its health was low. When its health is less than the size path to the nearest food added with a buffer value, it would execute the path found by the BFS to eat the food. This strategy had a major drawback – enemy snakes could steal food from it while it was low on health, causing it to starve.
+Slithering to Success at BattleSnake 2017: https://rdbrck.com/news/slithering-success-battlesnake-2017/
